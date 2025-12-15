@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LearnOnline</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    /* Header */
+    header {
+      background: #034f9b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    /* Sections */
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    /* Courses */
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .course {
+      background: rgb(236, 182, 182);
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    .course button {
+      background: #3e0ddf;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    /* Testimonials */
+    .testimonial {
+      background: white;
+      margin: 15px auto;
+      padding: 20px;
+      max-width: 600px;
+      border-radius: 6px;
+    }
+
+    /* Footer */
+    footer {
+      background: #034281;
+      color: rgb(103, 236, 14);
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Learn Online With Us</h1>
+  <p>Upgrade Your Skills Anytime, Anywhere...</p>
+</header>
+
+<!-- Courses Section -->
+<section>
+  <h2>Our Courses</h2>
+
+  <div class="courses">
+    <div class="course">
+      <h3>HTML & CSS Basics</h3>
+      <p>Learn how to build websites from scratch.</p>
+      <button onclick="enroll()">Enroll Now</button>
+    </div>
+
+    <div class="course">
+      <h3>JavaScript for Beginners</h3>
+      <p>Make your websites interactive.</p>
+      <button onclick="enroll()">Enroll Now</button>
+    </div>
+
+    <div class="course">
+      <h3>Python Programming</h3>
+      <p>Start coding with Python.</p>
+      <button onclick="enroll()">Enroll Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section>
+  <h2>What Our Students Say</h2>
+
+  <div class="testimonial">
+    <p>"This platform helped me get my first job!"</p>
+    <strong>- Param</strong>
+  </div>
+
+  <div class="testimonial">
+    <p>"Very beginner-friendly and easy to understand."</p>
+    <strong>- Megha</strong>
+  </div>
+
+  <div class="testimonial">
+    <p>"The courses are well structured and practical."</p>
+    <strong>- Jitesh</strong>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 LearnOnlineWithUs. All Rights Reserved.</p>
+</footer>
+
+<script>
+  function enroll() {
+    alert("You have successfully enrolled in the course!");
+  }
+</script>
+
+</body>
+</html>
